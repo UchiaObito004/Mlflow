@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/a7158da39bc34a5c8df5062f98131f40/artifacts
+deleted_time: 1768108986980
+end_time: 1768108723072
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: a7158da39bc34a5c8df5062f98131f40
+run_name: Random_forest_classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768108723022
+status: 4
+tags: []
+user_id: parivat

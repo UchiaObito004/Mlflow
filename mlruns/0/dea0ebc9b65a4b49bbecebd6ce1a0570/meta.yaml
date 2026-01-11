@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/dea0ebc9b65a4b49bbecebd6ce1a0570/artifacts
+deleted_time: 1768105746402
+end_time: 1768105705857
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: dea0ebc9b65a4b49bbecebd6ce1a0570
+run_name: nebulous-snail-212
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768105705806
+status: 3
+tags: []
+user_id: parivat

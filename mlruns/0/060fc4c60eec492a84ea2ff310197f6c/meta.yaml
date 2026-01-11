@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/060fc4c60eec492a84ea2ff310197f6c/artifacts
+deleted_time: 1768106067168
+end_time: 1768106010203
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 060fc4c60eec492a84ea2ff310197f6c
+run_name: melodic-frog-648
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768106010170
+status: 3
+tags: []
+user_id: parivat

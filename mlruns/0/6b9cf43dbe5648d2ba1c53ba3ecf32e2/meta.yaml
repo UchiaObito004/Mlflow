@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/6b9cf43dbe5648d2ba1c53ba3ecf32e2/artifacts
+deleted_time: 1768106662782
+end_time: 1768106415920
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 6b9cf43dbe5648d2ba1c53ba3ecf32e2
+run_name: nebulous-ape-547
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768106415894
+status: 3
+tags: []
+user_id: parivat

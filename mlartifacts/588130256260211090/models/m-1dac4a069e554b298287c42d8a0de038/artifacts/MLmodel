@@ -1,0 +1,28 @@
+artifact_path: mlflow-artifacts:/588130256260211090/models/m-1dac4a069e554b298287c42d8a0de038/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.0
+is_signature_from_type_hint: false
+mlflow_version: 3.8.1
+model_id: m-1dac4a069e554b298287c42d8a0de038
+model_size_bytes: 8769
+model_uuid: m-1dac4a069e554b298287c42d8a0de038
+prompts: null
+run_id: fb3557378fbc4f4fbffcd47c6c1a53af
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1, 13]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-01-11 11:13:05.417825'

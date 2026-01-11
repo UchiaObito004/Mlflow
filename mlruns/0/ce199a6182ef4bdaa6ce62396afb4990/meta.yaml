@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/ce199a6182ef4bdaa6ce62396afb4990/artifacts
+deleted_time: 1768106067163
+end_time: 1768106010163
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: ce199a6182ef4bdaa6ce62396afb4990
+run_name: sassy-penguin-496
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768106010125
+status: 3
+tags: []
+user_id: parivat

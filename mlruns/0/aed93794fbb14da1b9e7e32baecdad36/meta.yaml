@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/aed93794fbb14da1b9e7e32baecdad36/artifacts
+deleted_time: 1768106662782
+end_time: 1768106220530
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: aed93794fbb14da1b9e7e32baecdad36
+run_name: crawling-donkey-728
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768106220508
+status: 3
+tags: []
+user_id: parivat

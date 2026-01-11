@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/6a4e7bff9e2646cd914424f36de84da8/artifacts
+deleted_time: 1768106067164
+end_time: 1768105705896
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 6a4e7bff9e2646cd914424f36de84da8
+run_name: unique-horse-125
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768105705866
+status: 3
+tags: []
+user_id: parivat
